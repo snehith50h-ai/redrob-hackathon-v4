@@ -1,0 +1,14 @@
+# Redrob Hackathon v4 - Submission Metadata
+team_name: "EL8"
+primary_contact:
+  name: "Snehith"
+  email: "snehith50h@gmail.com"
+  phone: "+918125265650"
+github_repository_url: "https://github.com/snehith50h-ai/redrob-hackathon-v4"
+sandbox_demo_link: "https://colab.research.google.com/drive/1Kxql9dVdBqr2YiGIpTM0ggtDzMf56aZX?usp=sharing"
+ai_tools_declared:
+  - "Sentence-Transformers (Local embedding model for pipeline)"
+  - "Ollama / Local LLM (Local reasoning for pipeline)"
+  - "Gemini (Used only for development/debugging assistance)"
+compute_environment: "Local Windows Machine, CPU Only, Python 3.11"
+methodology_summary: "Two-Stage Hybrid Re-ranker utilizing local semantic vector screening followed by a sparse keyword token intersection matrix to enforce strict technical requirement alignment under 5 minutes on CPU." followed by a sparse keyword token intersection matrix to enforce strict technical requirement alignment under 5 minutes on CPU."
